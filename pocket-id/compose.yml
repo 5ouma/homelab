@@ -49,7 +49,7 @@ services:
 
   backup:
     container_name: pocket-id_backup
-    image: docker.io/offen/docker-volume-backup:v2.50.2@sha256:c0d241667212b3a50f6820e8c5e195627f8648520dd41cc3304e1b4c8041f95b
+    image: docker.io/offen/docker-volume-backup:v2.51.0@sha256:9b611d0a0f87add85a05ad7e13110f6d64363da8515da7103fc564a77d079c3f
     environment:
       BACKUP_CRON_EXPRESSION: 0 5 * * *
       BACKUP_FILENAME: pocket-id_database_%Y%m%d.{{ .Extension }}
