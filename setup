@@ -166,7 +166,7 @@ enableServices() {
 } && run 'enableServices' '## 🎽 Enable system services'
 
 configureReflector() {
-  declare -r country="$(curl -s https://ipapi.co/country_name)"
+  declare -r country="$(curl -s https://ipwho.is | jq -r '.country')"
   if (grep -q -- "--country $country" /etc/xdg/reflector/reflector.conf && grep -q -- '--sort rate' /etc/xdg/reflector/reflector.conf || ! shouldProceed); then
     skip
   fi
