@@ -139,21 +139,21 @@ sudo -v
 
 
 updateSystem() {
-  gum spin 'Synchronizing package databases...' -- yay -Sy
-  if (! yay -Qu &>/dev/null || ! shouldProceed); then
+  gum spin 'Synchronizing package databases...' -- sudo pacman -Sy
+  if (! pacman -Qu &>/dev/null || ! shouldProceed); then
     skip
   fi
 
-  yay -Su "${pacmanArgs[@]}"
+  sudo pacman -Su "${pacmanArgs[@]}"
 } && run 'updateSystem' '## 🔧 Update system'
 
 installPackages() {
   declare -r packages=(docker docker-compose firewalld jq pacman-contrib reflector tailscale)
-  if (yay -Q "${packages[@]}" &>/dev/null || ! shouldProceed); then
+  if (pacman -Q "${packages[@]}" &>/dev/null || ! shouldProceed); then
     skip
   fi
 
-  yay -S --needed "${pacmanArgs[@]}" "${packages[@]}"
+  sudo pacman -S --needed "${pacmanArgs[@]}" "${packages[@]}"
 } && run 'installPackages' '## 📦 Install packages'
 
 enableServices() {

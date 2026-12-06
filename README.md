@@ -58,7 +58,7 @@
 
 ### 🔐 Requirements
 
-- Arch Linux with yay installed
+- Arch Linux
 - `$USER` has sudo privilege
 
 ## 📥 Installation
