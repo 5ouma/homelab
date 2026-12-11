@@ -9,21 +9,21 @@ workflows:
         - 'dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d'
         - 'tailscale/github-action@v4.4.0'
     '.github/workflows/pre-commit.yml':
-        - '5ouma/utils@v0.13.3'
+        - '5ouma/utils@v0.14.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d'
 dependencies:
-    '5ouma/utils@v0.13.3':
-        ref: 'v0.13.3'
-        commit: 'sha1-1e7a66fb00da1446aa2ac2610ac9cf025c8aa93f'
+    '5ouma/utils@v0.14.0':
+        ref: 'v0.14.0'
+        commit: 'sha1-81ee1d3bf9b614b97e1c36284e0d6f20a618f42f'
         owner_id: 101255979
         repo_id: 849736738
         uses:
             - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
             - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-            - 'actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e'
-            - 'j178/prek-action@44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d'
+            - 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
+            - 'j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2'
             - 'pre-commit-ci/lite-action@062bca0919bc9d6e66755cc05074b70c77e111fc'
     'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
         ref: 'v6.1.0'
@@ -35,9 +35,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e':
-        ref: 'v7.0.0'
-        commit: 'sha1-b7ad1dad31e06c5925ef5d2fc7ad053ef454303e'
+    'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5':
+        ref: 'v7.1.0'
+        commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
     'appleboy/ssh-action@v1.2.5':
@@ -50,9 +50,9 @@ dependencies:
         commit: 'sha1-ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d'
         owner_id: 1588572
         repo_id: 265601040
-    'j178/prek-action@44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d':
-        ref: 'v3.1.0'
-        commit: 'sha1-44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d'
+    'j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2':
+        ref: 'v3.1.2'
+        commit: 'sha1-ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2'
         owner_id: 10510431
         repo_id: 1052387486
     'pre-commit-ci/lite-action@062bca0919bc9d6e66755cc05074b70c77e111fc':
