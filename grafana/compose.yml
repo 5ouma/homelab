@@ -42,6 +42,8 @@ services:
         condition: service_healthy
       cadvisor:
         condition: service_healthy
+      bluetti-exporter:
+        condition: service_healthy
     restart: unless-stopped
 
   smartctl-exporter:
@@ -78,6 +80,19 @@ services:
     privileged: true
     healthcheck:
       test: [CMD, wget, --spider, -q, http://localhost:8080/healthz]
+      interval: 10s
+      retries: 5
+    restart: unless-stopped
+
+  bluetti-exporter:
+    container_name: grafana_bluetti-exporter
+    image: ghcr.io/5ouma/bluetti-exporter:v0.1.0@sha256:1e3be5259656116fc8d2fdd1ac3245bb42bdd2cc3ad6b999ec898fe3d2113076
+    environment:
+      BLUETTI_APP_KEY: $BLUETTI_APP_KEY
+      BLUETTI_APP_SECRET: $BLUETTI_APP_SECRET
+    ports:
+      - 9198:9198
+    healthcheck:
       interval: 10s
       retries: 5
     restart: unless-stopped

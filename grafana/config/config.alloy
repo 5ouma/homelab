@@ -87,6 +87,17 @@ prometheus.scrape "cadvisor" {
   scrape_interval = "15s"
 }
 
+prometheus.scrape "bluetti_exporter" {
+  targets = [{
+    __address__ = "localhost:9198",
+    job         = "bluetti",
+    instance    = local.file.hostname.content,
+  }]
+
+  forward_to      = [prometheus.remote_write.cloud.receiver]
+  scrape_interval = "15s"
+}
+
 prometheus.scrape "speedtest_tracker" {
   targets = [{
     __address__ = "localhost:9080",
