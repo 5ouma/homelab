@@ -86,7 +86,7 @@ services:
 
   bluetti-exporter:
     container_name: grafana_bluetti-exporter
-    image: ghcr.io/5ouma/bluetti-exporter:v0.1.0@sha256:1e3be5259656116fc8d2fdd1ac3245bb42bdd2cc3ad6b999ec898fe3d2113076
+    image: ghcr.io/5ouma/bluetti-exporter:v0.1.1@sha256:9febdaed646995ad80ba17b818c620418e5788474524cf386d58f70b2588b041
     environment:
       BLUETTI_APP_KEY: $BLUETTI_APP_KEY
       BLUETTI_APP_SECRET: $BLUETTI_APP_SECRET
