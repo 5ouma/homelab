@@ -49,6 +49,15 @@ services:
       retries: 5
     restart: unless-stopped
 
+  redis:
+    container_name: immich_redis
+    image: docker.io/valkey/valkey:9.2.2@sha256:4f4df4329a2987d49cc51196136f523cbba2f8bd331cca23a7d85ca058e2d28d
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 10s
+      retries: 5
+    restart: unless-stopped
+
   database:
     container_name: &immich_database immich_database
     image: ghcr.io/immich-app/postgres:18-vectorchord1.5.0@sha256:144a8b17a1ad69b10086b64d5a5a76d360faf40d371f1d9818089329dfa9a122
@@ -64,15 +73,6 @@ services:
       docker-volume-backup.exec-label: *immich_database
       docker-volume-backup.archive-pre: pg_dump -d '$DB_DATABASE_NAME' -U '$DB_USERNAME' -f /tmp/backup/immich.sql
     healthcheck:
-      interval: 10s
-      retries: 5
-    restart: unless-stopped
-
-  redis:
-    container_name: immich_redis
-    image: docker.io/redis:7.2.5-alpine3.19@sha256:8f157725f8eee31e65a8d4765f1f986d76aedc1a0503345dfb63a2b1b5a441ee
-    healthcheck:
-      test: [CMD, redis-cli, ping]
       interval: 10s
       retries: 5
     restart: unless-stopped
