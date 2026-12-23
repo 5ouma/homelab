@@ -20,8 +20,13 @@
    |  `PROMETHEUS_USERNAME`  |  Prometheus Username  |
    |       `LOKI_URL`        |       Loki URL        |
    |     `LOKI_USERNAME`     |     Loki Username     |
+   |    `BLUETTI_APP_KEY`    |   [BLUETTI App Key]   |
+   |  `BLUETTI_APP_SECRET`   | [BLUETTI App Secret]  |
 
-2. 🚀 Start the Docker Compose
+[BLUETTI App Key]: https://open.bluetti.com
+[BLUETTI App Secret]: https://open.bluetti.com
+
+1. 🚀 Start the Docker Compose
 
    ```sh
    docker compose up -d
