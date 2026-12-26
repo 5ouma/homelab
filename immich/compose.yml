@@ -79,7 +79,7 @@ services:
 
   public-proxy:
     container_name: immich_public-proxy
-    image: docker.io/alangrainger/immich-public-proxy:4.3.0@sha256:52c7dbe3e9baeb75f93907a049ad8a8fff434dcde2f6401c6eae884c02798ed0
+    image: docker.io/alangrainger/immich-public-proxy:4.3.1@sha256:65b6fdf780179b69cd0147dd195974bf6715914ac8518fe5b848293be31026da
     environment:
       IMMICH_URL: http://server:2283
     configs:
