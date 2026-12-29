@@ -25,13 +25,13 @@
 
 ## 🔧 Setup
 
-1. 📋 Clone this Repository
+1. Clone this Repository
 
    ```sh
    git clone https://github.com/5ouma/homelab.git
    ```
 
-2. 🏔️ Copy the [`.env.tmpl`](./.env.tmpl) file to `.env` and Edit it
+2. Copy the [`.env.tmpl`](./.env.tmpl) file to `.env` and Edit it
 
    |          Name           |                  Value                   |
    | :---------------------: | :--------------------------------------: |
@@ -42,7 +42,7 @@
 
    [Shoutrrr Services]: https://containrrr.dev/shoutrrr/dev/services/overview
 
-3. 📝 Follow the instructions below
+3. Follow the instructions below
 
    - [🟠 Grafana](./grafana)
    - [🌸 Immich](./immich)
@@ -76,7 +76,7 @@ bash <(curl https://lab.5ouma.me)
 
 ## 💾 Restore Data
 
-1. 🗝️ Decrypt the Data
+1. Decrypt the Data
 
    ```sh
    # Your database password
@@ -84,7 +84,7 @@ bash <(curl https://lab.5ouma.me)
    tar -xzf ./backup.tar.gz
    ```
 
-2. 🐘 Copy the Database
+2. Copy the Database
 
    ```sh
    docker compose create
