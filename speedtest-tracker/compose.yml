@@ -3,7 +3,7 @@ name: speedtest-tracker
 services:
   speedtest-tracker:
     container_name: speedtest-tracker
-    image: docker.io/linuxserver/speedtest-tracker:1.16.2@sha256:61759b456a82c74ab058ad3693f4e5a24543e770108d7ed927efdb4cb2982fbe
+    image: docker.io/linuxserver/speedtest-tracker:1.17.0@sha256:3f3a5ad975afdc6eb9f85f2b8837b6fc8a785fddb4588f61021e63f12c298037
     environment:
       APP_KEY: $APP_KEY
       DB_CONNECTION: pgsql
